@@ -1,0 +1,4 @@
+interface:
+  display_name: "Check Axel flights"
+  short_description: "Compare Axel fares and itinerary conditions"
+  default_prompt: "Use $check-axel-flights to check prices for my trip."

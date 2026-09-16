@@ -1,0 +1,18 @@
+{
+  "name": "axel-flights",
+  "version": "0.1.0",
+  "description": "Compare Axel flight prices through public trip-selection links and explain fare conditions.",
+  "author": {
+    "name": "Axel",
+    "url": "https://helloaxel.com/en"
+  },
+  "homepage": "https://helloaxel.com/en/ai",
+  "keywords": [
+    "travel",
+    "flights",
+    "flight-prices",
+    "axel"
+  ],
+  "skills": "./skills/",
+  "logo": "assets/axel-icon.png"
+}
