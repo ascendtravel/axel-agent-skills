@@ -1,0 +1,15 @@
+{
+  "name": "axel",
+  "description": "Agent plugins from Axel, the AI travel agent at helloaxel.com",
+  "owner": {
+    "name": "Axel",
+    "url": "https://helloaxel.com/en"
+  },
+  "plugins": [
+    {
+      "name": "axel-flights",
+      "source": "./",
+      "description": "Compare Axel flight prices through public trip-selection links and explain fare conditions."
+    }
+  ]
+}

@@ -8,11 +8,26 @@ The `check-axel-flights` skill guides trip selection, comparable fare interpreta
 
 Example request: “Check Axel flight prices for my trip. I’ll give you the route, dates and traveler details.” If the host lacks web browsing, the skill supplies the public link and does not claim to have checked fares.
 
+## Install
+
+In Claude Code 2.1.275 or later:
+
+```
+/plugin install axel-flights --marketplace ascendtravel/axel-agent-skills
+```
+
+Other hosts: use the manifest for that host, listed under Package formats.
+
+## Live prices without browsing
+
+Axel also runs an MCP server at `https://helloaxel.com/mcp` that returns live flight and hotel prices beside the published fare or rate. It is separate from this package. See the [developer page](https://helloaxel.com/en/ai/api) and its listing in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.helloaxel).
+
 ## Package formats
 
 - `plugin.json`: portable Agent Plugins 1.0.0 manifest, with OpenAI presentation metadata.
 - `.codex-plugin/plugin.json`: Codex compatibility manifest.
 - `.claude-plugin/plugin.json`: Claude plugin manifest.
+- `.claude-plugin/marketplace.json`: Claude Code marketplace entry, so the install line above works.
 - `.cursor-plugin/plugin.json`: Cursor plugin manifest.
 - `skills/check-axel-flights/SKILL.md`: shared workflow.
 
