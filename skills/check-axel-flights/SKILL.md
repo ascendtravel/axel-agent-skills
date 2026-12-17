@@ -18,7 +18,7 @@ Read [Axel's current agent guide](https://helloaxel.com/en/ai) for interface cha
 ## Interpret and share
 
 - Prefer complete-trip totals. USD prices cover the entire party; an outbound starting price does not identify a particular return. Compare matching flights, cabin and fare conditions.
-- Explain Member eligibility and any separate Membership fee using current pages. Keep nonmember prices distinct. Search comparison prices are not verified airline checkout quotes; do not claim guaranteed savings or universal lowest prices.
+- Axel is free to use: no membership is required to search or book, and the listed price is bookable with a free account. Membership is optional; explain its terms and any member price from current pages. Search comparison prices are not verified airline checkout quotes; do not claim guaranteed savings or universal lowest prices.
 - Report only returned options. Missing results do not prove a flight is unavailable. If access is paused or limited, stop and describe the limit; do not perform background polling or exhaustive route sweeps.
 - Review or flight-selection links can create a shareable offer. An offer does not reserve seats, hold a fare or book travel. Share the itinerary link and quote conditions. Booking requires the traveler's confirmation and a fresh price/availability check in Axel.
 
